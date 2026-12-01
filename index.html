@@ -25,7 +25,7 @@ nav a{text-decoration:none;color:var(--mute);font-size:15px;white-space:nowrap}n
 .hero{position:relative;padding:70px 0 90px;overflow:hidden;border:0}
 .hero .wrap{display:grid;grid-template-columns:1.3fr .8fr;gap:40px;align-items:center;position:relative;z-index:1}
 .hero h1{font-size:clamp(38px,6.4vw,76px);font-weight:800;margin:10px 0 14px}
-.role{font-size:clamp(18px,2.4vw,24px);color:var(--mute);min-height:1.6em}.role span{color:var(--acc);font-weight:600}.role i{display:inline-block;width:2px;height:1em;background:var(--acc);vertical-align:-3px;animation:b 1s steps(1) infinite}
+.role{font-size:clamp(18px,2.4vw,24px);color:var(--mute);min-height:3.4em}.role span{white-space:nowrap}.role span{color:var(--acc);font-weight:600}.role i{display:inline-block;width:2px;height:1em;background:var(--acc);vertical-align:-3px;animation:b 1s steps(1) infinite}
 @keyframes b{50%{opacity:0}}
 .hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .ph{aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);box-shadow:12px 12px 0 var(--acc2)}.ph img{width:100%;height:100%;object-fit:cover;display:block}
@@ -53,11 +53,24 @@ nav a{text-decoration:none;color:var(--mute);font-size:15px;white-space:nowrap}n
 .sheet img{width:100px;height:125px;object-fit:cover;border:1px solid #bbb}
 .sheet table{width:100%;border-collapse:collapse}.sheet td,.sheet th{padding:5px 9px;border:1px solid #dfe3ea;text-align:left;vertical-align:top}.sheet th{background:#e8edff;width:34%}
 .sheet thead th{background:#2347d9;color:#fff;width:auto}.sheet ul{padding-left:20px}.sheet .sig{display:flex;justify-content:space-between;margin-top:26px;border-top:1px solid #bbb;padding-top:10px}
+[hidden]{display:none!important}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs button{padding:8px 18px;border-radius:99px;border:1px solid var(--line);background:var(--surf);color:var(--ink);font:500 15px 'Hind Siliguri';cursor:pointer}.tabs button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.sheet .top img{flex:none}.sheet td{word-break:break-word}
+.cvb{background:#fff;color:#1c2333;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;font-size:14px;line-height:1.5}
+.cvb .hd{display:grid;grid-template-columns:240px 1fr;background:#2b3452;color:#fff;align-items:center}.cvb .pc{display:grid;place-items:center;padding:22px 0}.cvb .pc img{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:top;border:4px solid #fff}
+.cvb .hd h3{font-size:28px;letter-spacing:.02em}.cvb .hd p{opacity:.85;letter-spacing:.06em;text-transform:uppercase;font-size:13px;margin-top:4px}.cvb .hd>div:last-child{padding:0 28px}
+.cvb .bd{display:grid;grid-template-columns:240px 1fr}.cvb aside{background:#e9ebef;padding:22px}.cvb .mn{padding:22px 30px}
+.cvb h4{font:800 13px 'Bricolage Grotesque';letter-spacing:.12em;text-transform:uppercase;color:#2b3452;border-bottom:2px solid #2b3452;padding-bottom:3px;margin:0 0 8px}.cvb aside h4{margin-top:20px}.cvb aside h4:first-child{margin-top:0}
+.cvb aside p,.cvb aside li{font-size:13px;word-break:break-word}.cvb ul{padding-left:18px}
+.cvb .ent{position:relative;border-left:2px solid #c9cedb;padding:0 0 10px 16px}.cvb .ent:before{content:"";position:absolute;left:-6px;top:6px;width:10px;height:10px;border-radius:50%;background:#2b3452}
+.cvb .t{display:flex;justify-content:space-between;gap:10px;font-weight:600}.cvb .t span:last-child{font-weight:400;color:#5b6472;white-space:nowrap}.cvb .s{color:#4a5368}.cvb .ent p{font-size:13px}
+.media{border-radius:10px;margin-bottom:18px;overflow:hidden;background:#0b0e14;display:grid;place-items:center}.media video,.media img{width:100%;max-height:440px;object-fit:contain;display:block}
+@media(max-width:700px){.cvb .hd,.cvb .bd{grid-template-columns:1fr}.cvb .hd>div:last-child{padding:0 22px 22px;text-align:center}}
 footer{padding:36px 0;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
 .rv{opacity:0;transform:translateY(14px);transition:.6s}.rv.in{opacity:1;transform:none}
 @media(max-width:760px){.hero .wrap,.two{grid-template-columns:1fr}.ph{max-width:260px;order:-1}nav b{display:none}.sheet .top{flex-direction:column-reverse}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
-@media print{@page{margin:12mm}body.pcv nav,body.pcv section:not(#cv),body.pcv footer,body.pcv #cv .no-print,body.pcv #cv h2,body.pcv #cv .lead{display:none!important}body.pcv #cv{padding:0;border:0}body.pcv #cv .sheet{border:0;padding:0}body.pcv{background:#fff}}
+@media print{@page{size:A4;margin:10mm}body{background:#fff!important}nav,section:not(#cv),footer,.no-print,#cv h2,#cv .lead,.hero{display:none!important}#cv{padding:0;border:0}#cv .wrap{padding:0;max-width:none}.sheet,.cvb{border:0!important;border-radius:0!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet{padding:0!important}.sheet tr,.sheet li,.ent{break-inside:avoid}.sheet h4{break-after:avoid}}
 </style>
 </head>
 <body>
@@ -68,9 +81,9 @@ footer{padding:36px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 <div>
 <p style="color:var(--mute)">Hello, I'm</p>
 <h1>S. M. Fahim Habib Mobassir</h1>
-<p class="role">Aspiring Robotics Enthusiast · <span id="typed"></span><i></i></p>
+<p class="role">Aspiring Robotics Enthusiast<br><span id="typed"></span><i></i></p>
 <p style="margin-top:16px;max-width:52ch;color:var(--mute)">Exploring the world of mobile robotics. A Bangladesh Army signalman who builds ESP32 robots, writes Android apps and is working toward a robotics company of his own.</p>
-<div class="acts"><a class="btn" href="#robotics">See my work</a><button class="btn o" onclick="dlCV()">Download CV</button></div>
+<div class="acts"><a class="btn" href="#robotics">See my work</a><a class="btn o" href="#cv">Download CV</a></div>
 <div class="stats"><div><b data-n="9">0</b><small>years of service</small></div><div><b data-n="2">0</b><small>robots built</small></div><div><b data-n="5">0</b><small>certificates</small></div></div>
 </div>
 <div class="ph"><img src="photo.jpg" alt="Portrait of S. M. Fahim Habib Mobassir"></div>
@@ -88,8 +101,8 @@ footer{padding:36px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 <h2>Robotics projects</h2>
 <p class="lead">Two robots built from scratch. Add photos or videos by adding files to the repository.</p>
 <div class="grid">
-<article class="card rv"><div class="pv">Pixel Robot</div><h3>Pixel Robot</h3><p>A compact, expressive robot prototype. It is designed around an ESP32 controller and a small pixel-style display for character and feedback.</p><span class="tag">ESP32</span><span class="tag">FreeRTOS</span><span class="tag">Embedded</span></article>
-<article class="card rv"><div class="pv">Unit X Robot</div><h3>Unit X Robot</h3><p>My own smart mobile robot, controlled over Wi-Fi from an Android app. Hardware: ESP32-S3 (N16R8), L298N dual H-bridge driver and four N20 gear motors. Motor tests are done and the Android control app is under development.</p><p style="margin-top:8px"><b>Planned:</b> live camera view, a Bangla/English AI command assistant with a safety check, line follower and patrol modes, autonomous navigation and OTA updates. Product versions under consideration: Mini Bot, Smart Bot and AI Bot.</p><span class="tag">ESP32-S3</span><span class="tag">Wi-Fi</span><span class="tag">Android control</span><span class="tag">In development</span></article>
+<article class="card rv"><div class="media"><video controls playsinline preload="metadata" poster="pixel-poster.jpg"><source src="pixel-robot.mp4" type="video/mp4"></video></div><h3>Pixel Robot</h3><p>A small handmade robot in a wooden case. Its face is a display with animated pixel eyes that give it character and feedback. Watch the demo above.</p><span class="tag">Animated display</span><span class="tag">Handmade</span><span class="tag">Embedded systems</span></article>
+<article class="card rv"><div class="media"><img src="unit-x.jpg" alt="Unit X robot car with an animated eye display" loading="lazy"></div><h3>Unit X Robot</h3><p>My own smart mobile robot, controlled over Wi-Fi from an Android app. Hardware: ESP32-S3 (N16R8), L298N dual H-bridge driver and four N20 gear motors. Motor tests are done and the Android control app is under development.</p><p style="margin-top:8px"><b>Planned:</b> live camera view, a Bangla/English AI command assistant with a safety check, line follower and patrol modes, autonomous navigation and OTA updates. Product versions under consideration: Mini Bot, Smart Bot and AI Bot.</p><span class="tag">ESP32-S3</span><span class="tag">Wi-Fi</span><span class="tag">Android control</span><span class="tag">In development</span></article>
 </div></div></section>
 
 <section id="app"><div class="wrap">
@@ -133,20 +146,47 @@ footer{padding:36px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 </div></section>
 
 <section id="cv"><div class="wrap">
-<h2>Curriculum Vitae</h2><p class="lead no-print">Formal CV. The button saves it as a PDF with my photo.</p>
-<p class="no-print" style="margin-bottom:20px"><button class="btn" onclick="dlCV()">Download CV (PDF)</button></p>
-<div class="sheet">
-<div class="top"><div><h3>S. M. Fahim Habib Mobassir</h3><p>Signalman (SNK), Corps of Signals, Bangladesh Army<br>Aspiring Robotics Enthusiast</p><p style="margin-top:8px">mdfahimhabib759@gmail.com · linkedin.com/in/s-m-fahim-habib-mobassir-043027215</p></div><img src="photo.jpg" alt="Passport-size photo"></div>
+<h2>Curriculum Vitae</h2><p class="lead">Two formats. Choose one and save it as a PDF. The button opens the print dialog, where you pick "Save as PDF".</p>
+<div class="no-print tabs"><button id="tA" onclick="showCV('a')">Classic format</button><button id="tB" onclick="showCV('b')">Professional format</button></div>
+<p class="no-print" style="margin:16px 0 20px"><button class="btn" onclick="dlCV()">Download this CV (PDF)</button></p>
+
+<div class="sheet" id="cvA">
+<div class="top"><div><h3>S. M. Fahim Habib Mobassir</h3><p>Signalman (SNK), Corps of Signals, Bangladesh Army<br>Aspiring Robotics Enthusiast</p><p style="margin-top:8px">mdfahimhabib759@gmail.com<br>linkedin.com/in/s-m-fahim-habib-mobassir-043027215</p></div><img src="photo.jpg" alt="Passport-size photo"></div>
 <h4>Personal details</h4><table>
 <tr><th>Full name</th><td>S. M. Fahim Habib Mobassir</td></tr><tr><th>Rank / Corps</th><td>SNK · Signal</td></tr><tr><th>Unit</th><td>2 Signal Battalion</td></tr><tr><th>Date of birth</th><td>30 August 2000</td></tr><tr><th>Nationality</th><td>Bangladeshi</td></tr><tr><th>Parents</th><td>Md. Moin Uddin · Mst. Habiba Khatun</td></tr><tr><th>Home district</th><td>Satkhira</td></tr><tr><th>Service length</th><td>9 years</td></tr></table>
 <h4>Education</h4><table><thead><tr><th>Qualification</th><th>Institution / Year</th></tr></thead><tr><td>HSC</td><td>Bangladesh Open University, 2020</td></tr><tr><td>SSC</td><td>Budhhata B.B.M. Collegiate School, 2017</td></tr><tr><td>National Skill Standard Basic (360 hrs), Database Programming</td><td>Sundarban Technical and Business Management College, 2017</td></tr></table>
 <h4>Military courses</h4><ul><li>Basic Trade Training (Operator)</li><li>Basic Map Reading (BMR)</li><li>Basic Commando Training</li></ul>
 <h4>Specialized certifications and training</h4><ul><li>Troubleshooting in Operating System (a2i, ICT Division)</li><li>Troubleshooting in Internet Connection-Related Issues</li><li>Troubleshooting in Multimedia Projector, 6th batch (a2i, 17 Nov 2026)</li><li>Microsoft Word Basic · Database Programming</li><li>Data Analytics Job Simulation, Deloitte (25 Nov 2026)</li><li>Zero to Hero in Robotics, Bongo Academy (30 Nov 2026)</li></ul>
-<h4>Projects</h4><ul><li>Pixel Robot and Unit X Robot (ESP32, FreeRTOS)</li><li>SalahTime Android app</li><li>My Gadget (venture in progress)</li></ul>
+<h4>Projects</h4><ul><li>Pixel Robot and Unit X Robot (ESP32-based robotics)</li><li>SalahTime Android app (Flutter)</li><li>My Gadget (technology and electronics business)</li></ul>
 <h4>Other relevant expertise</h4><ul><li>Typing in English and Bangla; MS Word, Excel, Google Docs</li><li>Hardware diagnostics and repair, BIOS/UEFI upgrades, Windows installation, drivers</li><li>Microcontroller programming (ESP32, FreeRTOS), robotics prototyping, custom Android apps</li></ul>
 <h4>Declaration</h4><p>I declare that all the information above is accurate, true and complete to the best of my knowledge and belief.</p>
 <div class="sig"><span>Date: &nbsp;&nbsp;/ &nbsp;&nbsp;/2026</span><span><b>S. M. Fahim Habib Mobassir</b><br>Bangladesh Army</span></div>
-</div></div></section>
+</div>
+
+<div class="cvb" id="cvB" hidden>
+<div class="hd"><div class="pc"><img src="photo.jpg" alt="Photo of S. M. Fahim Habib Mobassir"></div><div><h3>S. M. FAHIM HABIB MOBASSIR</h3><p>Signalman · Robotics and Embedded Systems</p></div></div>
+<div class="bd"><aside>
+<h4>Contact</h4><p>mdfahimhabib759@gmail.com</p><p>linkedin.com/in/s-m-fahim-habib-mobassir-043027215</p><p>Satkhira, Bangladesh</p><p>mygadget.com.bd</p>
+<h4>Personal</h4><p>Born: 30 August 2000<br>Nationality: Bangladeshi<br>Father: Md. Moin Uddin<br>Mother: Mst. Habiba Khatun</p>
+<h4>Skills</h4><ul><li>ESP32 and FreeRTOS</li><li>Robotics prototyping</li><li>Android apps (Flutter)</li><li>Hardware diagnostics and repair</li><li>Windows, BIOS/UEFI, drivers</li><li>MS Word, Excel, Google Docs</li><li>Typing in English and Bangla</li></ul>
+<h4>Military training</h4><ul><li>Basic Trade Training (Operator)</li><li>Basic Map Reading</li><li>Basic Commando Training</li></ul>
+</aside><div class="mn">
+<h4>Profile</h4><p>Signal soldier with 9 years of service in the Bangladesh Army. I build ESP32 robots and Android apps in my own time and run a small gadget business. My goal is a robotics company built in Bangladesh.</p>
+<h4 style="margin-top:18px">Experience</h4>
+<div class="ent"><div class="t"><span>Signalman, 2 Signal Battalion</span><span>9 years</span></div><div class="s">Corps of Signals, Bangladesh Army</div><p>Communication systems, equipment troubleshooting and field duty.</p></div>
+<div class="ent"><div class="t"><span>Founder, My Gadget</span><span>Present</span></div><div class="s">Technology and electronics business, Satkhira</div><p>Gadgets and accessories, with a move toward own robotics products.</p></div>
+<div class="ent"><div class="t"><span>Robotics and app projects</span><span>Present</span></div><div class="s">Pixel Robot · Unit X Robot · SalahTime</div><p>Expressive display robot, Wi-Fi mobile robot, and a Flutter prayer-times app.</p></div>
+<h4 style="margin-top:18px">Education</h4>
+<div class="ent"><div class="t"><span>Higher Secondary Certificate</span><span>2020</span></div><div class="s">Bangladesh Open University</div></div>
+<div class="ent"><div class="t"><span>Secondary School Certificate</span><span>2017</span></div><div class="s">Budhhata B.B.M. Collegiate School</div></div>
+<div class="ent"><div class="t"><span>NSS Basic (360 hrs), Database Programming</span><span>2017</span></div><div class="s">Sundarban Technical and Business Management College (BTEB)</div></div>
+<h4 style="margin-top:18px">Certificates</h4>
+<div class="ent"><div class="t"><span>Zero to Hero in Robotics, Bongo Academy</span><span>2026</span></div></div>
+<div class="ent"><div class="t"><span>Data Analytics Job Simulation, Deloitte (Forage)</span><span>2026</span></div></div>
+<div class="ent"><div class="t"><span>Troubleshooting in Multimedia Projector, a2i</span><span>2026</span></div></div>
+<div class="ent"><div class="t"><span>Troubleshooting in Operating System, a2i</span><span>2026</span></div></div>
+</div></div></div>
+</div></section>
 
 <section id="contact"><div class="wrap">
 <h2>Contact</h2><p class="lead">Open to collaboration on robotics, embedded systems and apps.</p>
@@ -159,8 +199,8 @@ footer{padding:36px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 $('#yr').textContent=new Date().getFullYear();
 // typed roles
-const roles=['Mobile Robotics','Embedded Systems (ESP32)','Android Development','Signal Soldier'];let ri=0,ci=0,del=false;
-(function t(){const w=roles[ri];$('#typed').textContent=w.slice(0,ci);if(!del&&ci++==w.length){del=true;return setTimeout(t,1400)}if(del&&--ci<0){del=false;ci=0;ri=(ri+1)%roles.length}setTimeout(t,del?40:80)})();
+const roles=['Mobile Robotics','Embedded Systems','Android Development','Signal Soldier'];let ri=0,ci=0,del=false;
+(function t(){const w=roles[ri];$('#typed').textContent=w.slice(0,ci);let d=del?40:85;if(!del&&ci===w.length){del=true;d=1400}else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;d=300}else ci+=del?-1:1;setTimeout(t,d)})();
 // counters
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(!x.isIntersecting)return;const el=x.target;if(el.dataset.n){let n=0,m=+el.dataset.n;const i=setInterval(()=>{el.textContent=++n;if(n>=m)clearInterval(i)},120)}el.classList.add('in');io.unobserve(el)}),{threshold:.4});
 $$('[data-n],.rv').forEach(e=>io.observe(e));
@@ -175,8 +215,9 @@ setInterval(()=>{if(!hold&&!matchMedia('(prefers-reduced-motion:reduce)').matche
 const lb=$('#lb');$$('.cert').forEach(c=>c.onclick=()=>{lb.querySelector('img').src=c.dataset.s;lb.classList.add('on');hold=true});
 lb.onclick=()=>{lb.classList.remove('on');hold=false};addEventListener('keydown',e=>{if(e.key=='Escape')lb.onclick()});
 // CV download (save as PDF)
-function dlCV(){location.hash='cv';document.body.classList.add('pcv');setTimeout(()=>print(),150)}
-addEventListener('afterprint',()=>document.body.classList.remove('pcv'));
+function showCV(k){$('#cvA').hidden=k!='a';$('#cvB').hidden=k!='b';$('#tA').setAttribute('aria-pressed',k=='a');$('#tB').setAttribute('aria-pressed',k=='b')}
+showCV('a');
+function dlCV(){setTimeout(()=>print(),100)}
 // signal wave
 const cv=$('#wave'),g=cv.getContext('2d');let T=0;
 function size(){cv.width=cv.offsetWidth*devicePixelRatio;cv.height=120*devicePixelRatio}size();addEventListener('resize',size);
